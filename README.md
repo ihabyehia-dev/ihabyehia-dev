@@ -4,6 +4,10 @@ I'm a second-year Computer Science student at Beirut Arab University, pursuing t
 
 I build database-backed applications and contribute to open-source software through bug fixes, regression testing, and code review. I'm currently seeking software engineering and AI internship opportunities.
 
+## Accepted open-source contribution
+
+**Merged into the upstream `main` branch on December 5, 2026:** [Sotto Access #50](https://github.com/getsotto/sotto-access/pull/50) — implemented a copy-environment-link feature with clipboard fallbacks in a Java/Spring Boot application, supported by Java and JavaScript regression tests. [View the upstream merge commit](https://github.com/getsotto/sotto-access/commit/24e8832c05171ac3f668a19a43bedea5972ca58c).
+
 ## Selected open-source pull requests — under review
 
 These are proposed changes in open pull requests, awaiting review or re-review.
@@ -12,7 +16,6 @@ These are proposed changes in open pull requests, awaiting review or re-review.
 | --- | --- |
 | [Google Error Prone #6445](https://github.com/google/error-prone/pull/6445) | Fix redundant-semicolon detection for Lombok-generated members, preserving required semicolons and adding regression coverage. |
 | OpenMRS [Core #6859](https://github.com/openmrs/openmrs-core/pull/6859) & [REST #783](https://github.com/openmrs/openmrs-module-webservices.rest/pull/783) | Enforce configured patient search limits and preserve pagination, including living-patient filtering and controller-level regression tests. |
-| [Sotto Access #50](https://github.com/getsotto/sotto-access/pull/50) | Add a copy-environment-link feature with clipboard fallbacks and Java and JavaScript tests. |
 | [Sotto #963](https://github.com/getsotto/sotto/pull/963) | Improve Python status-page generation by rejecting unreadable incident files without overwriting the existing page. |
 | [Meta Java Business SDK #503](https://github.com/meta/facebook-java-business-sdk/pull/503) | Introduce country-aware postal code normalization while preserving significant characters and existing hashed values. |
 | [Apache Maven #14231](https://github.com/apache/maven/pull/14231) | Propose reusing completed prerequisite goals in lifecycle fork planning, with unit and integration regression tests. |
