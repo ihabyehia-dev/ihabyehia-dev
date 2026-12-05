@@ -1,6 +1,23 @@
 # Ihab Yehia
 
-I'm a second-year computer science student at Beirut Arab University on the Artificial Intelligence track. I build web applications with PHP and MySQL and use Java for data structures and open-source work. I'm interested in full-stack software engineering and AI internships.
+I'm a second-year Computer Science student at Beirut Arab University, pursuing the Artificial Intelligence track. I'm interested in Java backend engineering, full-stack development, and applied AI.
+
+I build database-backed applications and contribute to open-source software through bug fixes, regression testing, and code review. I'm currently seeking software engineering and AI internship opportunities.
+
+## Selected open-source pull requests — under review
+
+These are proposed changes in open pull requests, awaiting review or re-review.
+
+| Project | Proposed contribution |
+| --- | --- |
+| [Google Error Prone #6445](https://github.com/google/error-prone/pull/6445) | Fix redundant-semicolon detection for Lombok-generated members, preserving required semicolons and adding regression coverage. |
+| OpenMRS [Core #6859](https://github.com/openmrs/openmrs-core/pull/6859) & [REST #783](https://github.com/openmrs/openmrs-module-webservices.rest/pull/783) | Enforce configured patient search limits and preserve pagination, including living-patient filtering and controller-level regression tests. |
+| [Sotto Access #50](https://github.com/getsotto/sotto-access/pull/50) | Add a copy-environment-link feature with clipboard fallbacks and Java and JavaScript tests. |
+| [Sotto #963](https://github.com/getsotto/sotto/pull/963) | Improve Python status-page generation by rejecting unreadable incident files without overwriting the existing page. |
+| [Meta Java Business SDK #503](https://github.com/meta/facebook-java-business-sdk/pull/503) | Introduce country-aware postal code normalization while preserving significant characters and existing hashed values. |
+| [Apache Maven #14231](https://github.com/apache/maven/pull/14231) | Propose reusing completed prerequisite goals in lifecycle fork planning, with unit and integration regression tests. |
+| [OpenMRS Core #6860](https://github.com/openmrs/openmrs-core/pull/6860) | Prevent a null-pointer exception during patient identifier validation and add a regression test. |
+| [OpenMRS Core #6858](https://github.com/openmrs/openmrs-core/pull/6858) | Add patient age-range searches with permission-aware pagination and tests for birthday boundaries and age at death. |
 
 ## Selected projects
 
@@ -11,16 +28,13 @@ I'm a second-year computer science student at Beirut Arab University on the Arti
 | [Hospital Emergency Triage System](https://github.com/ihabyehia-dev/Hospital-System-PROJECT.java) | Follow a patient through two linked queues in a Java simulation. Patients with equal priority keep their arrival order. |
 | [Banking Management System](https://github.com/ihabyehia-dev/Banking-Management-System-project) | Open a demo account, make a deposit, and reload the transaction history after a restart. Balances use integer cents. |
 
-## Open-source pull requests
+## Technical skills and interests
 
-| Project | Change proposed |
-| --- | --- |
-| [Google Error Prone #6445](https://github.com/google/error-prone/pull/6445) | Preserve required field semicolons when Lombok generates getters and setters. The regression test runs the annotation processor. |
-| [Meta Java Business SDK #503](https://github.com/meta/facebook-java-business-sdk/pull/503) | Normalize postal codes by country so an international postal code keeps its significant characters. |
-| [OpenMRS Core #6858](https://github.com/openmrs/openmrs-core/pull/6858) | Add patient search by age range with permission-aware pagination and tests for birthday boundaries. |
+- **Languages:** Java, C++, PHP, JavaScript, SQL, HTML, CSS
+- **Backend and databases:** Spring Boot, Hibernate/JPA, MySQL
+- **Development and testing:** Git, GitHub, Maven, JUnit, regression testing, GitHub Actions and CI workflows
+- **Currently developing:** Python, machine learning, and Java backend engineering
 
-## Tools and interests
-
-I work with Java, C++, PHP, SQL, HTML, CSS, and JavaScript. My Java contributions use Maven, JUnit, and Hibernate. Alongside my coursework I'm learning Python, machine learning, and Spring Boot, and I'm a member of the ACM AI track.
+I'm also a member of the ACM AI track.
 
 [Get in touch by email](mailto:ihabyehia06@gmail.com)
