@@ -35,6 +35,17 @@ These are proposed changes in open pull requests, awaiting review, approval or m
 | [Hospital Emergency Triage System](https://github.com/ihabyehia-dev/Hospital-System-PROJECT.java) | Follow a patient through two linked queues in a Java simulation. Patients with equal priority keep their arrival order. |
 | [Banking Management System](https://github.com/ihabyehia-dev/Banking-Management-System-project) | Open a demo account, make a deposit, and reload the transaction history after a restart. Balances use integer cents. |
 
+## University coursework
+
+My university exercises are grouped by subject for easier navigation. Each lab has its own folder; original repositories remain available through the lab indexes.
+
+| Collection | Contents |
+| --- | --- |
+| [Java University Labs](https://github.com/ihabyehia-dev/Java-University-Labs) | 10 labs covering arrays, linked lists, recursion, stacks and queues. |
+| [C and C++ University Labs](https://github.com/ihabyehia-dev/Clang-cpplang-University-Labs) | 11 labs, including source files, headers and sample datasets. |
+| [Web Programming Labs](https://github.com/ihabyehia-dev/Web-Programming-Labs) | 6 labs covering HTML, CSS and JavaScript. |
+| [SQL University Labs](https://github.com/ihabyehia-dev/SQL-University-Labs) | 2 database and SQL coursework documents. |
+
 ## Technical skills and interests
 
 - **Languages:** Java, C++, PHP, JavaScript, SQL, HTML, CSS
