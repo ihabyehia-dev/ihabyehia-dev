@@ -37,7 +37,7 @@ These are proposed changes in open pull requests, awaiting review, approval or m
 
 ## University coursework
 
-My university exercises are grouped by subject for easier navigation. Each lab has its own folder; original repositories remain available through the lab indexes.
+My university exercises are grouped by subject for easier navigation. Each lab has its own folder in the corresponding collection.
 
 | Collection | Contents |
 | --- | --- |
