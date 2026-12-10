@@ -10,12 +10,15 @@ I build database-backed applications and contribute to open-source software thro
 
 **Merged into the upstream `main` branch on December 8, 2026:** [Sotto #963](https://github.com/getsotto/sotto/pull/963) — fixed Python status-page generation to reject missing or unreadable incident files without overwriting the existing page, supported by regression tests. [View the upstream merge commit](https://github.com/getsotto/sotto/commit/73d04e89eff7a6477d4aac6f06b8434e2732f06c).
 
+**Merged into the upstream `main` branch on December 10, 2026:** [Sotto #970](https://github.com/getsotto/sotto/pull/970) — corrected Python uptime-history generation to exclude future-dated samples, with regression tests for date boundaries and unmeasured history. [View the upstream merge commit](https://github.com/getsotto/sotto/commit/2ea3dd59ffde3938fc528f82a832fbc767e28763).
+
 ## Selected open-source pull requests — under review
 
-These are proposed changes in open pull requests, awaiting review or re-review.
+These are proposed changes in open pull requests, awaiting review, approval or merge.
 
 | Project | Proposed contribution |
 | --- | --- |
+| [Kestra Prometheus #84](https://github.com/kestra-io/plugin-prometheus/pull/84) | Implement a Java exporter-scraping task with Prometheus text parsing, streaming storage, authentication, proxy/TLS support, resource limits and regression tests. [Code review](https://github.com/kestra-io/plugin-prometheus/pull/84#pullrequestreview-6281738976) recommends approval; [QA](https://github.com/kestra-io/plugin-prometheus/pull/84#issuecomment-7589994851) passed 99/99 scenarios across three Kestra versions. Main CI and security scan passed; awaiting maintainer approval and merge. |
 | [Google Error Prone #6445](https://github.com/google/error-prone/pull/6445) | Fix redundant-semicolon detection for Lombok-generated members, preserving required semicolons and adding regression coverage. |
 | OpenMRS [Core #6859](https://github.com/openmrs/openmrs-core/pull/6859) & [REST #783](https://github.com/openmrs/openmrs-module-webservices.rest/pull/783) | Enforce configured patient search limits and preserve pagination, including living-patient filtering and controller-level regression tests. |
 | [Meta Java Business SDK #503](https://github.com/meta/facebook-java-business-sdk/pull/503) | Introduce country-aware postal code normalization while preserving significant characters and existing hashed values. |
