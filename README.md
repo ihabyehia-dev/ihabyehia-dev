@@ -6,13 +6,13 @@ I build database-backed applications and contribute to open-source software thro
 
 ## Accepted open-source contributions
 
+**Merged into the upstream `main` branch on December 12, 2026:** [Apache Camel #31753](https://github.com/apache/camel/pull/31753) — fixed JCR numeric property conversion for Integer, Long, Double and BigDecimal, improved listener registration recovery and session lifecycle management, and added 14 regression tests. All 30 component tests passed. [View the upstream merge commit](https://github.com/apache/camel/commit/5a97b47fbc87f6b2d112c8b78ba64566387f5d21).
+
 **Merged into the upstream `main` branch on December 5, 2026:** [Sotto Access #50](https://github.com/getsotto/sotto-access/pull/50) — implemented a copy-environment-link feature with clipboard fallbacks in a Java/Spring Boot application, supported by Java and JavaScript regression tests. [View the upstream merge commit](https://github.com/getsotto/sotto-access/commit/24e8832c05171ac3f668a19a43bedea5972ca58c).
 
 **Merged into the upstream `main` branch on December 8, 2026:** [Sotto #963](https://github.com/getsotto/sotto/pull/963) — fixed Python status-page generation to reject missing or unreadable incident files without overwriting the existing page, supported by regression tests. [View the upstream merge commit](https://github.com/getsotto/sotto/commit/73d04e89eff7a6477d4aac6f06b8434e2732f06c).
 
 **Merged into the upstream `main` branch on December 10, 2026:** [Sotto #970](https://github.com/getsotto/sotto/pull/970) — corrected Python uptime-history generation to exclude future-dated samples, with regression tests for date boundaries and unmeasured history. [View the upstream merge commit](https://github.com/getsotto/sotto/commit/2ea3dd59ffde3938fc528f82a832fbc767e28763).
-
-**Merged into the upstream `main` branch on December 12, 2026:** [Apache Camel #31753](https://github.com/apache/camel/pull/31753) — fixed JCR numeric property conversion for Integer, Long, Double and BigDecimal, improved listener registration recovery and session lifecycle management, and added 14 regression tests. All 30 component tests passed. [View the upstream merge commit](https://github.com/apache/camel/commit/5a97b47fbc87f6b2d112c8b78ba64566387f5d21).
 
 ## Selected open-source pull requests — under review
 
