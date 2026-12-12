@@ -12,6 +12,8 @@ I build database-backed applications and contribute to open-source software thro
 
 **Merged into the upstream `main` branch on December 10, 2026:** [Sotto #970](https://github.com/getsotto/sotto/pull/970) — corrected Python uptime-history generation to exclude future-dated samples, with regression tests for date boundaries and unmeasured history. [View the upstream merge commit](https://github.com/getsotto/sotto/commit/2ea3dd59ffde3938fc528f82a832fbc767e28763).
 
+**Merged into the upstream `main` branch on December 12, 2026:** [Apache Camel #31753](https://github.com/apache/camel/pull/31753) — fixed JCR numeric property conversion for Integer, Long, Double and BigDecimal, improved listener registration recovery and session lifecycle management, and added 14 regression tests. All 30 component tests passed. [View the upstream merge commit](https://github.com/apache/camel/commit/5a97b47fbc87f6b2d112c8b78ba64566387f5d21).
+
 ## Selected open-source pull requests — under review
 
 These are proposed changes in open pull requests, awaiting review, approval or merge.
