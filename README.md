@@ -1,60 +1,124 @@
 # Ihab Yehia
 
-I'm a second-year Computer Science student at Beirut Arab University, pursuing the Artificial Intelligence track. I'm interested in Java backend engineering, full-stack development, and applied AI.
+**Computer Science student | Open-source contributor | Java backend & applied AI**
 
-I build database-backed applications and contribute to open-source software through bug fixes, regression testing, and code review. I'm currently seeking software engineering and AI internship opportunities.
+Second-year Computer Science student at Beirut Arab University, pursuing the Artificial Intelligence track and participating in the ACM AI track. I build backend applications, evidence-oriented AI prototypes, and database-backed software, with an emphasis on reliability, regression testing, and clear technical documentation.
 
-## Accepted open-source contributions
+Currently seeking software engineering, backend development, and AI internship opportunities.
 
-**Merged into the upstream `main` branch on December 12, 2026:** [Apache Camel #31753](https://github.com/apache/camel/pull/31753) — fixed JCR numeric property conversion for Integer, Long, Double and BigDecimal, improved listener registration recovery and session lifecycle management, and added 14 regression tests. All 30 component tests passed. [View the upstream merge commit](https://github.com/apache/camel/commit/5a97b47fbc87f6b2d112c8b78ba64566387f5d21).
+## Open-source contributions
 
-**Merged into the upstream `main` branch on December 5, 2026:** [Sotto Access #50](https://github.com/getsotto/sotto-access/pull/50) — implemented a copy-environment-link feature with clipboard fallbacks in a Java/Spring Boot application, supported by Java and JavaScript regression tests. [View the upstream merge commit](https://github.com/getsotto/sotto-access/commit/24e8832c05171ac3f668a19a43bedea5972ca58c).
+**5 merged upstream pull requests across 4 external repositories** as of December 14, 2026. These are contributions accepted into projects outside my own GitHub account.
 
-**Merged into the upstream `main` branch on December 8, 2026:** [Sotto #963](https://github.com/getsotto/sotto/pull/963) — fixed Python status-page generation to reject missing or unreadable incident files without overwriting the existing page, supported by regression tests. [View the upstream merge commit](https://github.com/getsotto/sotto/commit/73d04e89eff7a6477d4aac6f06b8434e2732f06c).
+### Accepted contributions
 
-**Merged into the upstream `main` branch on December 10, 2026:** [Sotto #970](https://github.com/getsotto/sotto/pull/970) — corrected Python uptime-history generation to exclude future-dated samples, with regression tests for date boundaries and unmeasured history. [View the upstream merge commit](https://github.com/getsotto/sotto/commit/2ea3dd59ffde3938fc528f82a832fbc767e28763).
+#### Kestra — Prometheus plugin
 
-## Selected open-source pull requests — under review
+[PR #84](https://github.com/kestra-io/plugin-prometheus/pull/84) · [Merge commit](https://github.com/kestra-io/plugin-prometheus/commit/1ac476b8258aa8299ae95c56bd488fc9605b6b81) · Merged December 14, 2026
 
-These are proposed changes in open pull requests, awaiting review, approval or merge.
+- Implemented a Java `Scrape` task that retrieves metrics directly from Prometheus-compatible exporters, without requiring a Prometheus server or PromQL query.
+- Added text exposition parsing, streaming Ion storage, `STORE`, `FETCH` and `FETCH_ONE` modes, authentication, custom headers, proxy/TLS options, and bounded request and sample limits. No new production dependencies were introduced.
+- Added 23 parser and task tests. Reported validation includes 26 tests passing on each of Kestra 1.3.39 and 2.0.15, 25 documentation rules passing, and a live local exporter test.
+- A [maintainer-posted QA report](https://github.com/kestra-io/plugin-prometheus/pull/84#issuecomment-7589994851) recorded **99/99 scenarios passing** across Kestra 1.3.50, 2.0.15 and 2.1.0 on an earlier reviewed revision of the PR.
 
-| Project | Proposed contribution |
+#### Apache Camel — JCR component
+
+[PR #31753](https://github.com/apache/camel/pull/31753) · [Merge commit](https://github.com/apache/camel/commit/5a97b47fbc87f6b2d112c8b78ba64566387f5d21) · Merged December 12, 2026
+
+- Corrected JCR numeric property conversion for `Integer`, `Long`, `Double` and `BigDecimal`.
+- Improved recovery after listener registration failures and session lifecycle management.
+- Added 14 regression tests; the component verification run reported **30 tests passed**, with no failures, errors or skipped tests.
+
+#### Sotto — status-page reliability
+
+- [PR #970](https://github.com/getsotto/sotto/pull/970) · [Merge commit](https://github.com/getsotto/sotto/commit/2ea3dd59ffde3938fc528f82a832fbc767e28763) · December 10, 2026 — Fixed Python uptime-history calculations to exclude future-dated samples, with regression coverage for date boundaries and unmeasured history.
+- [PR #963](https://github.com/getsotto/sotto/pull/963) · [Merge commit](https://github.com/getsotto/sotto/commit/73d04e89eff7a6477d4aac6f06b8434e2732f06c) · December 8, 2026 — Added explicit error handling for missing or unreadable incident files, preserving the existing generated page, with command-line regression tests.
+
+#### Sotto Access — Java/Spring Boot application
+
+[PR #50](https://github.com/getsotto/sotto-access/pull/50) · [Merge commit](https://github.com/getsotto/sotto-access/commit/24e8832c05171ac3f668a19a43bedea5972ca58c) · Merged December 5, 2026
+
+Implemented copying published environment links with clipboard fallbacks and Java/JavaScript regression tests.
+
+### Active upstream pull requests
+
+The following are proposed changes, not accepted upstream functionality. Status checked December 14, 2026.
+
+<details>
+<summary>View 11 open upstream pull requests</summary>
+
+| Pull request | Proposed change |
 | --- | --- |
-| [Kestra Prometheus #84](https://github.com/kestra-io/plugin-prometheus/pull/84) | Implement a Java exporter-scraping task with Prometheus text parsing, streaming storage, authentication, proxy/TLS support, resource limits and regression tests. [Code review](https://github.com/kestra-io/plugin-prometheus/pull/84#pullrequestreview-6281738976) recommends approval; [QA](https://github.com/kestra-io/plugin-prometheus/pull/84#issuecomment-7589994851) passed 99/99 scenarios across three Kestra versions. Main CI and security scan passed; awaiting maintainer approval and merge. |
-| [Google Error Prone #6445](https://github.com/google/error-prone/pull/6445) | Fix redundant-semicolon detection for Lombok-generated members, preserving required semicolons and adding regression coverage. |
-| OpenMRS [Core #6859](https://github.com/openmrs/openmrs-core/pull/6859) & [REST #783](https://github.com/openmrs/openmrs-module-webservices.rest/pull/783) | Enforce configured patient search limits and preserve pagination, including living-patient filtering and controller-level regression tests. |
-| [Meta Java Business SDK #503](https://github.com/meta/facebook-java-business-sdk/pull/503) | Introduce country-aware postal code normalization while preserving significant characters and existing hashed values. |
-| [Apache Maven #14231](https://github.com/apache/maven/pull/14231) | Propose reusing completed prerequisite goals in lifecycle fork planning, with unit and integration regression tests. |
-| [OpenMRS Core #6860](https://github.com/openmrs/openmrs-core/pull/6860) | Prevent a null-pointer exception during patient identifier validation and add a regression test. |
-| [OpenMRS Core #6858](https://github.com/openmrs/openmrs-core/pull/6858) | Add patient age-range searches with permission-aware pagination and tests for birthday boundaries and age at death. |
+| [Google Error Prone #6445](https://github.com/google/error-prone/pull/6445) | Improve redundant-semicolon detection around Lombok-generated members and preserve required semicolons. |
+| [Apache Maven #14231](https://github.com/apache/maven/pull/14231) | Reuse compatible completed prerequisites in lifecycle fork planning; add unit and integration regression coverage. |
+| [Meta Java Business SDK #503](https://github.com/meta/facebook-java-business-sdk/pull/503) | Normalize postal codes by country while preserving existing hashed values. |
+| [OpenMRS Core #6859](https://github.com/openmrs/openmrs-core/pull/6859) | Enforce configured maximum patient-search results and test pagination boundaries. |
+| [OpenMRS REST #783](https://github.com/openmrs/openmrs-module-webservices.rest/pull/783) | Preserve patient-search pagination and living-patient filtering under configured limits. |
+| [OpenMRS Core #6860](https://github.com/openmrs/openmrs-core/pull/6860) | Prevent a null-pointer exception in patient identifier validation. |
+| [OpenMRS Core #6858](https://github.com/openmrs/openmrs-core/pull/6858) | Add a permission-aware patient age-range search API; pagination and deceased-patient age handling remain under review. |
+| [OpenMRS Core #6857](https://github.com/openmrs/openmrs-core/pull/6857) | Replace selected untyped Hibernate HL7 DAO queries with typed query APIs. |
+| [Sotto #1063](https://github.com/getsotto/sotto/pull/1063) | Separate ongoing incidents from resolved history and preserve ordering, with regression tests. |
+| [Sotto #1067](https://github.com/getsotto/sotto/pull/1067) | Add production Caddy smoke tests for HTTPS, security headers and health routing. |
+| [Sotto #1109](https://github.com/getsotto/sotto/pull/1109) | Document blank environment-template generation, missing-name checks and internationalized README updates. |
 
-## Selected projects
+</details>
 
-| Project | What you can try |
+## Featured projects
+
+### [MAKAI / MechIQ](https://github.com/ihabyehia-dev/MechIQ)
+
+**Python · AI-assisted workflows · Evidence modeling · Web development**
+
+An interactive automotive research prototype that separates user-reported evidence from unconfirmed diagnostic hypotheses.
+
+- Structured vehicle context, diagnostic trouble-code parsing, adaptive interviews, and session corrections.
+- Deterministic safety screening, evidence provenance, and bounded conversation memory.
+- Local web interface with optional Ollama conversation and Brave Search integration, source-linked responses, and an explicit offline mode.
+- Cross-platform Python CI, Chromium browser acceptance tests, and CodeQL checks passed for the reviewed [PR #34](https://github.com/ihabyehia-dev/MechIQ/pull/34) revision. The PR reports 166 local Python tests passing.
+
+[Python CI](https://github.com/ihabyehia-dev/MechIQ/actions/runs/49291660228) · [Browser CI](https://github.com/ihabyehia-dev/MechIQ/actions/runs/49291660242) · [CodeQL](https://github.com/ihabyehia-dev/MechIQ/actions/runs/49291651388)
+
+Research preview only: live model and search behavior remain unverified; it is not a validated diagnostic or roadworthiness system.
+
+### Additional engineering projects
+
+| Project | Engineering focus |
 | --- | --- |
-| [IRONFIT](https://github.com/ihabyehia-dev/IRONFIT-Gym-Membership-Website) | Choose a membership, book a class, and see the remaining capacity change. The PHP application uses a MySQL transaction to reserve each place. |
-| [StudyShelf](https://github.com/ihabyehia-dev/StudyShelf-Student-Marketplace_PROJECT) | Search a student catalog by keyword and category, sort by price, and save favorites. Administrators manage listings in the same application. |
-| [Hospital Emergency Triage System](https://github.com/ihabyehia-dev/Hospital-System-PROJECT.java) | Follow a patient through two linked queues in a Java simulation. Patients with equal priority keep their arrival order. |
-| [Banking Management System](https://github.com/ihabyehia-dev/Banking-Management-System-project) | Open a demo account, make a deposit, and reload the transaction history after a restart. Balances use integer cents. |
+| [IRONFIT](https://github.com/ihabyehia-dev/IRONFIT-Gym-Membership-Website) | PHP/MySQL gym membership and class booking demo; transactions and row locking protect class capacity. |
+| [StudyShelf](https://github.com/ihabyehia-dev/StudyShelf-Student-Marketplace_PROJECT) | PHP/MySQL student catalog with prepared queries, search, filtering, favorites, and role-based administration. |
+| [Hospital Emergency Triage System](https://github.com/ihabyehia-dev/Hospital-System-PROJECT.java) | Educational Java simulation using custom FIFO and stable-priority linked queues, with an automated test runner. |
+| [Banking Management System](https://github.com/ihabyehia-dev/Banking-Management-System-project) | Java OOP simulation using integer-cent arithmetic, validated transactions, and local file persistence. |
 
-## University coursework
+## Technical skills
 
-My university exercises are grouped by subject for easier navigation. Each lab has its own folder in the corresponding collection.
+| Area | Tools and techniques used in my work |
+| --- | --- |
+| Programming | Java, Python, C, C++, PHP, JavaScript, SQL |
+| Backend & databases | Spring Boot, Hibernate/JPA, REST APIs, MySQL |
+| AI engineering | Structured agent workflows, evidence modeling, optional LLM integration, deterministic validation |
+| Testing & reliability | JUnit, Python unittest, regression and integration testing, browser and smoke testing |
+| Build & development | Git, GitHub, Maven, Gradle, Docker, GitHub Actions, Linux/WSL |
+| Observability & security | Prometheus exposition parsing, HTTPS/TLS, HTTP security headers, input validation |
+| Web | HTML, CSS, JavaScript |
+
+## Education & coursework
+
+**Beirut Arab University** — Computer Science, second year; Artificial Intelligence track. ACM AI track member.
+
+<details>
+<summary>University lab collections</summary>
 
 | Collection | Contents |
 | --- | --- |
-| [Java University Labs](https://github.com/ihabyehia-dev/Java-University-Labs) | 10 labs covering arrays, linked lists, recursion, stacks and queues. |
-| [C and C++ University Labs](https://github.com/ihabyehia-dev/Clang-cpplang-University-Labs) | 11 labs, including source files, headers and sample datasets. |
+| [Java University Labs](https://github.com/ihabyehia-dev/Java-University-Labs) | 10 labs: arrays, linked lists, recursion, stacks and queues. |
+| [C and C++ University Labs](https://github.com/ihabyehia-dev/Clang-cpplang-University-Labs) | 11 labs with source code, headers and sample datasets. |
 | [Web Programming Labs](https://github.com/ihabyehia-dev/Web-Programming-Labs) | 6 labs covering HTML, CSS and JavaScript. |
 | [SQL University Labs](https://github.com/ihabyehia-dev/SQL-University-Labs) | 2 database and SQL coursework documents. |
 
-## Technical skills and interests
+</details>
 
-- **Languages:** Java, C++, PHP, JavaScript, SQL, HTML, CSS
-- **Backend and databases:** Spring Boot, Hibernate/JPA, MySQL
-- **Development and testing:** Git, GitHub, Maven, JUnit, regression testing, GitHub Actions and CI workflows
-- **Currently developing:** Python, machine learning, and Java backend engineering
+## Contact
 
-I'm also a member of the ACM AI track.
+Open to software engineering and AI internship opportunities, technical collaboration, and open-source work.
 
-[Get in touch by email](mailto:ihabyehia06@gmail.com)
+[Email me](mailto:ihabyehia06@gmail.com)
