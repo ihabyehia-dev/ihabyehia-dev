@@ -8,7 +8,7 @@ Currently seeking software engineering, backend development, and AI internship o
 
 ## Open-source contributions
 
-**5 merged upstream pull requests across 4 external repositories** as of December 14, 2026. These are contributions accepted into projects outside my own GitHub account.
+**7 merged upstream pull requests across 4 external repositories** as of December 16, 2026. These are contributions accepted into projects outside my own GitHub account.
 
 ### Accepted contributions
 
@@ -29,8 +29,10 @@ Currently seeking software engineering, backend development, and AI internship o
 - Improved recovery after listener registration failures and session lifecycle management.
 - Added 14 regression tests; the component verification run reported **30 tests passed**, with no failures, errors or skipped tests.
 
-#### Sotto — status-page reliability
+#### Sotto — status pages and production web reliability
 
+- [PR #1067](https://github.com/getsotto/sotto/pull/1067) · [Merge commit](https://github.com/getsotto/sotto/commit/8d0b4005a3dd921b51481157a2847930ff9e2a61) · December 16, 2026 — Added production Caddyfile smoke tests for HTTPS homepage delivery, security headers and `/health` routing, using local fixtures and an existing CI Caddy build. The rebased PR passed its required GitHub Actions checks.
+- [PR #1063](https://github.com/getsotto/sotto/pull/1063) · [Merge commit](https://github.com/getsotto/sotto/commit/60eb0de6627be46f7d7db1617c3945d404f4cfff) · December 15, 2026 — Displayed ongoing incidents ahead of resolved history while preserving newest-first order and distinct empty/unavailable feed handling, with regression tests.
 - [PR #970](https://github.com/getsotto/sotto/pull/970) · [Merge commit](https://github.com/getsotto/sotto/commit/2ea3dd59ffde3938fc528f82a832fbc767e28763) · December 10, 2026 — Fixed Python uptime-history calculations to exclude future-dated samples, with regression coverage for date boundaries and unmeasured history.
 - [PR #963](https://github.com/getsotto/sotto/pull/963) · [Merge commit](https://github.com/getsotto/sotto/commit/73d04e89eff7a6477d4aac6f06b8434e2732f06c) · December 8, 2026 — Added explicit error handling for missing or unreadable incident files, preserving the existing generated page, with command-line regression tests.
 
@@ -42,13 +44,14 @@ Implemented copying published environment links with clipboard fallbacks and Jav
 
 ### Active upstream pull requests
 
-The following are proposed changes, not accepted upstream functionality. Status checked December 14, 2026.
+The following are proposed changes, not accepted upstream functionality. Status checked December 16, 2026.
 
 <details>
-<summary>View 11 open upstream pull requests</summary>
+<summary>View 10 open upstream pull requests</summary>
 
 | Pull request | Proposed change |
 | --- | --- |
+| [Apache Wicket #2131](https://github.com/apache/wicket/pull/2131) | Recover DBSC cross-origin page navigations safely while preserving same-origin credential checks; includes regression tests. |
 | [Google Error Prone #6445](https://github.com/google/error-prone/pull/6445) | Improve redundant-semicolon detection around Lombok-generated members and preserve required semicolons. |
 | [Apache Maven #14231](https://github.com/apache/maven/pull/14231) | Reuse compatible completed prerequisites in lifecycle fork planning; add unit and integration regression coverage. |
 | [Meta Java Business SDK #503](https://github.com/meta/facebook-java-business-sdk/pull/503) | Normalize postal codes by country while preserving existing hashed values. |
@@ -57,15 +60,13 @@ The following are proposed changes, not accepted upstream functionality. Status 
 | [OpenMRS Core #6860](https://github.com/openmrs/openmrs-core/pull/6860) | Prevent a null-pointer exception in patient identifier validation. |
 | [OpenMRS Core #6858](https://github.com/openmrs/openmrs-core/pull/6858) | Add a permission-aware patient age-range search API; pagination and deceased-patient age handling remain under review. |
 | [OpenMRS Core #6857](https://github.com/openmrs/openmrs-core/pull/6857) | Replace selected untyped Hibernate HL7 DAO queries with typed query APIs. |
-| [Sotto #1063](https://github.com/getsotto/sotto/pull/1063) | Separate ongoing incidents from resolved history and preserve ordering, with regression tests. |
-| [Sotto #1067](https://github.com/getsotto/sotto/pull/1067) | Add production Caddy smoke tests for HTTPS, security headers and health routing. |
 | [Sotto #1109](https://github.com/getsotto/sotto/pull/1109) | Document blank environment-template generation, missing-name checks and internationalized README updates. |
 
 </details>
 
 ## Featured projects
 
-### [MAKAI / MechIQ](https://github.com/ihabyehia-dev/MechIQ)
+### [MAKINA / MechIQ](https://github.com/ihabyehia-dev/MechIQ)
 
 **Python · AI-assisted workflows · Evidence modeling · Web development**
 
