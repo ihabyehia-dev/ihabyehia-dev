@@ -8,9 +8,18 @@ Currently seeking software engineering, backend development, and AI internship o
 
 ## Open-source contributions
 
-**7 merged upstream pull requests across 4 external repositories** as of December 16, 2026. These are contributions accepted into projects outside my own GitHub account.
+**8 merged upstream pull requests across 4 external repositories** as of December 17, 2026. These are contributions accepted into projects outside my own GitHub account.
 
 ### Accepted contributions
+
+#### Apache Camel — Reactive executor concurrency
+
+[PR #32026](https://github.com/apache/camel/pull/32026) · [Merge commit](https://github.com/apache/camel/commit/235e363cae724fe56eb71cc1a9948571d03be774) · Merged December 16, 2026 (UTC)
+
+- Removed redundant `volatile` modifiers from three thread-confined worker fields while preserving shared atomic statistics.
+- Added regression coverage for platform and virtual thread isolation, nested synchronous execution, task ordering and exactly-once execution.
+- Reported Maven verification: **9 tests passed**, with no failures, errors or skipped tests.
+- Conducted preliminary JMH benchmarking on JDK 25; documented inconclusive results without claiming a performance improvement. Maintainer Claus Ibsen reviewed the thread-confinement reasoning, approved and merged the contribution.
 
 #### Kestra — Prometheus plugin
 
@@ -44,7 +53,7 @@ Implemented copying published environment links with clipboard fallbacks and Jav
 
 ### Active upstream pull requests
 
-The following are proposed changes, not accepted upstream functionality. Status checked December 16, 2026.
+The following are proposed changes, not accepted upstream functionality. Status checked December 17, 2026.
 
 <details>
 <summary>View 10 open upstream pull requests</summary>
@@ -97,7 +106,7 @@ Research preview only: live model and search behavior remain unverified; it is n
 | Programming | Java, Python, C, C++, PHP, JavaScript, SQL |
 | Backend & databases | Spring Boot, Hibernate/JPA, REST APIs, MySQL |
 | AI engineering | Structured agent workflows, evidence modeling, optional LLM integration, deterministic validation |
-| Testing & reliability | JUnit, Python unittest, regression and integration testing, browser and smoke testing |
+| Testing & reliability | JUnit, Python unittest, JMH benchmarking, concurrency regression tests, integration, browser and smoke testing |
 | Build & development | Git, GitHub, Maven, Gradle, Docker, GitHub Actions, Linux/WSL |
 | Observability & security | Prometheus exposition parsing, HTTPS/TLS, HTTP security headers, input validation |
 | Web | HTML, CSS, JavaScript |
