@@ -8,7 +8,7 @@ Currently seeking software engineering, backend development, and AI internship o
 
 ## Open-source contributions
 
-**8 merged upstream pull requests across 4 external repositories** as of December 17, 2026. These are contributions accepted into projects outside my own GitHub account.
+**8 merged upstream pull requests across 4 external repositories** as of December 20, 2026. These are contributions accepted into projects outside my own GitHub account.
 
 ### Accepted contributions
 
@@ -53,7 +53,7 @@ Implemented copying published environment links with clipboard fallbacks and Jav
 
 ### Active upstream pull requests
 
-The following are proposed changes, not accepted upstream functionality. Status checked December 17, 2026.
+The following are proposed changes, not accepted upstream functionality. Status checked December 20, 2026.
 
 <details>
 <summary>View 10 open upstream pull requests</summary>
@@ -74,6 +74,19 @@ The following are proposed changes, not accepted upstream functionality. Status 
 </details>
 
 ## Featured projects
+
+### [CATCH](https://github.com/ihabyehia-dev/CATCH)
+
+**Python · Static analysis · Developer tooling**
+
+Early-alpha, local-first software analysis platform. Implemented deterministic AST analysis, dependency graphs and cycle detection, static control-flow and complexity metrics, versioned JSON reports, bounded repository analysis and a persistent syntax cache. AI test generation, test execution and coverage are planned, not implemented.
+
+### [CampaignIQ](https://github.com/ihabyehia-dev/CampaignIQ)
+
+**Python · SQLite · Agent workflows**
+
+Advertising intelligence prototype with evidence retrieval, constrained budget optimization, independent numerical auditing and human-approved exports. Built for HackerRank Orchestrate (December 2026).
+
 
 ### [MAKINA / MechIQ](https://github.com/ihabyehia-dev/MechIQ)
 
@@ -126,6 +139,11 @@ Research preview only: live model and search behavior remain unverified; it is n
 | [SQL University Labs](https://github.com/ihabyehia-dev/SQL-University-Labs) | 2 database and SQL coursework documents. |
 
 </details>
+
+## Certifications & competitions
+
+- **HackerRank Orchestrate — December 2026:** Certificate of Achievement for building and deploying an AI agent; final rank 2,458 of 4,459.
+- **HackerRank Software Engineer Intern Skills Certification — November 2026.**
 
 ## Contact
 
