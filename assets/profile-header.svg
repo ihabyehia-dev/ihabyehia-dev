@@ -1,10 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Ihab Yehia — Software Engineering, Open Source, Applied AI">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#131d30"/></linearGradient><linearGradient id="accent" x2="1"><stop stop-color="#70e1c4"/><stop offset="1" stop-color="#8cb8ff"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern></defs>
-<rect width="1200" height="330" rx="18" fill="url(#bg)"/><rect width="1200" height="330" rx="18" fill="url(#grid)"/>
-<path d="M810 0L1200 0V330H965Z" fill="#142d3b" opacity=".4"/><circle cx="1070" cy="170" r="130" fill="none" stroke="#70e1c4" stroke-opacity=".2" stroke-width="1"/><circle cx="1070" cy="170" r="92" fill="none" stroke="#8cb8ff" stroke-opacity=".22"/><circle cx="1070" cy="170" r="54" fill="none" stroke="#70e1c4" stroke-opacity=".4"/><circle cx="1070" cy="170" r="5" fill="#70e1c4"/>
-<rect x="65" y="48" width="156" height="27" rx="13" fill="#153c43"/><text x="82" y="66" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#8de5d1" letter-spacing="1.5">IHABYEHIA-DEV</text>
-<text x="65" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="69" font-weight="bold" fill="#f4f7fc">Ihab Yehia</text>
-<rect x="65" y="182" width="76" height="4" rx="2" fill="url(#accent)"/>
-<text x="65" y="228" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" fill="#a7bfd6">Software Engineering  <tspan fill="#70e1c4">·</tspan>  Open Source  <tspan fill="#70e1c4">·</tspan>  Applied AI</text>
-<text x="65" y="275" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#7e9aaf">BUILD SYSTEMS. TEST ASSUMPTIONS. SHIP WITH EVIDENCE.</text>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#131d30"/></linearGradient>
+<linearGradient id="accent" x2="1"><stop stop-color="#70e1c4"/><stop offset="1" stop-color="#8cb8ff"/></linearGradient>
+<pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern>
+<clipPath id="nameReveal"><rect x="64" y="90" width="0" height="84"><animate attributeName="width" values="0;470;470" keyTimes="0;.75;1" dur="2.6s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+<path d="M810 0H1200V330H965Z" fill="#142d3b" opacity=".4"/>
+<g fill="none" stroke="#70e1c4" stroke-width="1">
+<circle cx="1065" cy="165" r="130" opacity=".14"><animate attributeName="r" values="123;133;123" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.28;.12" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="1065" cy="165" r="92" opacity=".24"><animate attributeName="r" values="90;96;90" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="1065" cy="165" r="54" opacity=".45"/>
+</g>
+<g transform="translate(1065 165)">
+<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+<path d="M0-116 A116 116 0 0 1 116 0" stroke="#70e1c4" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M0 75 A75 75 0 0 1 -75 0" stroke="#8cb8ff" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+<circle cx="0" cy="-116" r="5" fill="#70e1c4"/>
+</g></g>
+<circle cx="1065" cy="165" r="5" fill="#70e1c4"><animate attributeName="opacity" values=".4;1;.4" dur="2.2s" repeatCount="indefinite"/></circle>
+<path d="M770 285h240m-210-20h140m-125-20h95" stroke="#8cb8ff" stroke-opacity=".23" stroke-width="2" stroke-linecap="round" stroke-dasharray="18 15"><animate attributeName="stroke-dashoffset" from="0" to="-132" dur="7s" repeatCount="indefinite"/></path>
+<rect x="65" y="48" width="156" height="27" rx="13" fill="#153c43"/>
+<text x="82" y="66" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#8de5d1" letter-spacing="1.5">IHABYEHIA-DEV</text>
+<g clip-path="url(#nameReveal)"><text x="65" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="69" font-weight="bold" fill="#f4f7fc">Ihab Yehia</text></g>
+<rect x="65" y="182" width="0" height="4" rx="2" fill="url(#accent)"><animate attributeName="width" from="0" to="76" dur="1s" begin="1.4s" fill="freeze"/></rect>
+<text x="65" y="228" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" fill="#a7bfd6" opacity="0">Software Engineering  <tspan fill="#70e1c4">·</tspan>  Open Source  <tspan fill="#70e1c4">·</tspan>  Applied AI<animate attributeName="opacity" from="0" to="1" dur="1s" begin="1.4s" fill="freeze"/></text>
+<text x="65" y="275" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#7e9aaf" opacity="0">BUILD SYSTEMS. TEST ASSUMPTIONS. SHIP WITH EVIDENCE.<animate attributeName="opacity" from="0" to="1" dur="1s" begin="2s" fill="freeze"/></text>
 </svg>
