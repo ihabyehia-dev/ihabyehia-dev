@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-label="Ihab Yehia animated git log with developer profile and projects">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#e8f0f8"/></linearGradient><clipPath id="clip"><rect width="1200" height="510" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="510" fill="url(#bg)"/>
+<rect x="0" y="0" width="1200" height="74" fill="#13243b"/>
+<text x="45" y="47" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="bold" fill="#f5f9ff">git log <tspan fill="#7dd4d0">--graph</tspan> <tspan fill="#9cb7d1">--oneline --all</tspan></text>
+<rect x="960" y="22" width="192" height="33" rx="16" fill="#245a64"/>
+<text x="981" y="44" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#e6fffb">● main / HEAD</text>
+<path d="M82 110V461" stroke="#138c90" stroke-width="6" stroke-linecap="round" stroke-dasharray="360" stroke-dashoffset="360"><animate attributeName="stroke-dashoffset" from="360" to="0" dur="3.2s" fill="freeze"/></path>
+<path d="M82 232C82 264 145 260 145 305V398C145 432 82 430 82 462" fill="none" stroke="#ef8656" stroke-width="5" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" from="300" to="0" dur="3.6s" begin="1.2s" fill="freeze"/></path>
+<g font-family="DejaVu Sans Mono,monospace">
+<g opacity="0"><circle cx="82" cy="118" r="14" fill="#fff" stroke="#138c90" stroke-width="6"/><rect x="124" y="96" width="104" height="32" rx="8" fill="#d8f5f2"/><text x="139" y="118" font-size="16" fill="#117478">HEAD</text><text x="250" y="122" font-size="28" font-weight="bold" fill="#162943">Ihab Yehia</text><animate attributeName="opacity" values="0;1" dur=".3s" begin=".35s" fill="freeze"/></g>
+<g opacity="0"><circle cx="82" cy="193" r="12" fill="#fff" stroke="#138c90" stroke-width="5"/><text x="128" y="185" font-size="18" font-weight="bold" fill="#223750">feat: engineering + open source</text><text x="128" y="212" font-size="16" fill="#62788e">Computer Science · AI track · Beirut Arab University</text><animate attributeName="opacity" values="0;1" dur=".35s" begin="1s" fill="freeze"/></g>
+<g opacity="0"><circle cx="82" cy="269" r="12" fill="#fff" stroke="#138c90" stroke-width="5"/><text x="128" y="261" font-size="18" font-weight="bold" fill="#223750">skills: languages &amp; markup</text><text x="128" y="288" font-size="16" fill="#62788e">Java · Python · C/C++ · PHP · JS · SQL · HTML · CSS</text><animate attributeName="opacity" values="0;1" dur=".35s" begin="1.8s" fill="freeze"/></g>
+<g opacity="0"><circle cx="145" cy="341" r="12" fill="#fff" stroke="#ef8656" stroke-width="5"/><text x="189" y="334" font-size="18" font-weight="bold" fill="#223750">branch: things I build</text><text x="189" y="362" font-size="16" fill="#62788e">CATCH · MAKINA / MechIQ · IRONFIT · CampaignIQ</text><animate attributeName="opacity" values="0;1" dur=".35s" begin="2.6s" fill="freeze"/></g>
+<g opacity="0"><circle cx="145" cy="408" r="12" fill="#fff" stroke="#ef8656" stroke-width="5"/><text x="189" y="400" font-size="18" font-weight="bold" fill="#223750">contrib: upstream open source</text><text x="189" y="428" font-size="16" fill="#62788e">Apache Camel · Kestra · Sotto · Maven PR #14231</text><animate attributeName="opacity" values="0;1" dur=".35s" begin="3.4s" fill="freeze"/></g>
+<g opacity="0"><circle cx="82" cy="462" r="12" fill="#fff" stroke="#138c90" stroke-width="5"/><text x="128" y="470" font-size="17" font-weight="bold" fill="#117478">merge: build carefully, test thoroughly, keep learning</text><animate attributeName="opacity" values="0;1" dur=".35s" begin="4.2s" fill="freeze"/></g>
+</g>
+<rect x="1085" y="90" width="70" height="7" rx="3" fill="#b6d9e3"/><rect x="1085" y="90" width="0" height="7" rx="3" fill="#138c90"><animate attributeName="width" values="0;70" dur="4.6s" fill="freeze"/></rect>
+</g></svg>
