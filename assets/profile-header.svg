@@ -1,40 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Ihab Yehia — Software Engineering, Open Source, Applied AI">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Ihab Yehia animated developer identity">
 <defs>
- <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9f0"/><stop offset="1" stop-color="#f0eafc"/></linearGradient>
- <linearGradient id="ink" x1="0" x2="1"><stop stop-color="#251d43"/><stop offset="1" stop-color="#47357d"/></linearGradient>
- <linearGradient id="pop" x1="0" x2="1"><stop stop-color="#fa755d"/><stop offset="1" stop-color="#b56cff"/></linearGradient>
- <clipPath id="frame"><rect width="1200" height="340" rx="24"/></clipPath>
- <clipPath id="name"><rect x="66" y="98" width="0" height="88"><animate attributeName="width" values="0;530;530" keyTimes="0;.8;1" dur="2.7s" fill="freeze"/></rect></clipPath>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#151515"/><stop offset="1" stop-color="#24221d"/></linearGradient>
+<clipPath id="reveal"><rect x="65" y="105" width="0" height="120"><animate attributeName="width" values="0;680;680" keyTimes="0;.82;1" dur="2.4s" fill="freeze"/></rect></clipPath>
+<clipPath id="clip"><rect width="1200" height="360"/></clipPath>
 </defs>
-<g clip-path="url(#frame)">
- <rect width="1200" height="340" fill="url(#paper)"/>
- <path d="M770-80L1260-80 1260 450 1050 450Z" fill="#e4dafa" opacity=".62"/>
- <path d="M830-50L1260-50 1260 410 1160 410Z" fill="#f9d4c7" opacity=".6"/>
- <path d="M0 320H1200" stroke="#cfc4df" stroke-width="1"/>
- <g opacity=".3" stroke="#9d89b8" stroke-width="1">
-  <path d="M820 0V340M875 0V340M930 0V340M985 0V340M1040 0V340M1095 0V340M1150 0V340"/>
-  <path d="M790 54H1200M790 109H1200M790 164H1200M790 219H1200M790 274H1200"/>
- </g>
- <g transform="translate(1010 168)">
-  <circle r="110" fill="#fffaf4" stroke="#342554" stroke-width="2"/>
-  <circle r="87" fill="none" stroke="#b9a7d5" stroke-width="1" stroke-dasharray="3 9"/>
-  <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
-   <path d="M-65 65L0-65 65 65Z" fill="none" stroke="#342554" stroke-width="4" stroke-linejoin="round"/>
-   <circle cx="0" cy="-65" r="10" fill="#fa755d"/>
-   <circle cx="-65" cy="65" r="8" fill="#b56cff"/>
-   <circle cx="65" cy="65" r="8" fill="#342554"/>
-  </g>
-  <circle r="9" fill="#342554"><animate attributeName="r" values="7;12;7" dur="2.8s" repeatCount="indefinite"/></circle>
- </g>
- <g transform="translate(760 275)">
-  <path d="M0 0H130" stroke="#fa755d" stroke-width="3" stroke-dasharray="18 12"><animate attributeName="stroke-dashoffset" from="0" to="-120" dur="6s" repeatCount="indefinite"/></path>
- </g>
- <rect x="66" y="42" width="190" height="34" rx="17" fill="#32254d"/>
- <circle cx="85" cy="59" r="5" fill="#ffad85"><animate attributeName="opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/></circle>
- <text x="100" y="64" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#fffaf4">IHABYEHIA-DEV</text>
- <g clip-path="url(#name)"><text x="64" y="176" font-family="DejaVu Sans,Arial,sans-serif" font-size="77" font-weight="bold" fill="url(#ink)">Ihab Yehia</text></g>
- <rect x="67" y="198" width="0" height="6" rx="3" fill="url(#pop)"><animate attributeName="width" from="0" to="104" dur=".9s" begin="1.6s" fill="freeze"/></rect>
- <text x="67" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" fill="#423658" opacity="0">Software Engineering  <tspan fill="#f26c61">·</tspan>  Open Source  <tspan fill="#f26c61">·</tspan>  Applied AI<animate attributeName="opacity" from="0" to="1" dur=".8s" begin="1.5s" fill="freeze"/></text>
- <text x="67" y="293" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="bold" letter-spacing="1.1" fill="#86769d" opacity="0">BUILD SYSTEMS. TEST ASSUMPTIONS. SHIP WITH EVIDENCE.<animate attributeName="opacity" from="0" to="1" dur=".8s" begin="2s" fill="freeze"/></text>
+<g clip-path="url(#clip)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect x="0" y="0" width="14" height="360" fill="#d7ff5b"/>
+<path d="M0 0H1200" stroke="#4b4b43" stroke-width="2"/>
+<path d="M0 359H1200" stroke="#4b4b43" stroke-width="2"/>
+<path d="M68 80H780" stroke="#494941" stroke-width="1"/>
+<text x="65" y="58" font-family="DejaVu Sans Mono,monospace" font-size="15" letter-spacing="2" fill="#d7ff5b">01 / PROFILE</text>
+<text x="780" y="58" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="#9a9b8e">IHABYEHIA-DEV</text>
+<g clip-path="url(#reveal)"><text x="57" y="204" font-family="DejaVu Sans,Arial,sans-serif" font-size="103" font-weight="900" letter-spacing="-5" fill="#f4f3e9">IHAB YEHiA</text></g>
+<rect x="65" y="224" width="0" height="6" fill="#d7ff5b"><animate attributeName="width" values="0;580" dur="1.2s" begin="1.3s" fill="freeze"/></rect>
+<text x="65" y="269" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e3e1d6" opacity="0">SOFTWARE ENGINEERING  /  OPEN SOURCE  /  APPLIED AI<animate attributeName="opacity" from="0" to="1" begin="1.6s" dur=".7s" fill="freeze"/></text>
+<text x="65" y="319" font-family="DejaVu Sans Mono,monospace" font-size="13" letter-spacing="1.4" fill="#aaa99b">BUILD  /  TEST  /  CONTRIBUTE</text>
+<g transform="translate(955 97)">
+<rect width="186" height="186" fill="#d7ff5b"/>
+<text x="18" y="80" font-family="DejaVu Sans Mono,monospace" font-size="63" font-weight="bold" fill="#171717">&lt;/&gt;</text>
+<path d="M20 122H166M20 147H125" stroke="#171717" stroke-width="5" stroke-linecap="square"/>
+<rect x="20" y="159" width="0" height="8" fill="#171717"><animate attributeName="width" values="0;146;45;146" dur="4s" repeatCount="indefinite"/></rect>
+</g>
+<path d="M826 85V298" stroke="#d7ff5b" stroke-width="2" stroke-dasharray="8 12"><animate attributeName="stroke-dashoffset" values="0;-80" dur="4s" repeatCount="indefinite"/></path>
+<rect x="1060" y="315" width="80" height="4" fill="#d7ff5b"/>
 </g>
 </svg>
