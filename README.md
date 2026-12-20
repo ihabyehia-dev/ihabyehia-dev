@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg?v=git-terminal-20261220" width="100%" alt="Animated git terminal introducing Ihab Yehia, languages, projects, and open-source contributions" />
+  <img src="assets/git-graph-profile.svg" width="100%" alt="Animated git graph introducing Ihab Yehia, skills, projects, and open-source contributions" />
 </p>
 
 <p align="center">
