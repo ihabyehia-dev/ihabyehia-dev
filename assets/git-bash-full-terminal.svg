@@ -2,9 +2,9 @@
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b1019"/><stop offset="1" stop-color="#101725"/></linearGradient>
 <clipPath id="frame"><rect x="0" y="0" width="1200" height="680" rx="14"/></clipPath>
-<clipPath id="type1"><rect x="32" y="133" height="33" width="0"><animate attributeName="width" values="0;0;540;540" keyTimes="0;.025;.105;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="type2"><rect x="32" y="253" height="33" width="0"><animate attributeName="width" values="0;0;600;600" keyTimes="0;.19;.27;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="type3"><rect x="32" y="515" height="33" width="0"><animate attributeName="width" values="0;0;700;700" keyTimes="0;.67;.76;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="type1"><rect x="32" y="133" height="33" width="0"><animate attributeName="width" values="0;0;540;540" keyTimes="0;.025;.105;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="type2"><rect x="32" y="253" height="33" width="0"><animate attributeName="width" values="0;0;600;600" keyTimes="0;.19;.27;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="type3"><rect x="32" y="515" height="33" width="0"><animate attributeName="width" values="0;0;700;700" keyTimes="0;.67;.76;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <g clip-path="url(#frame)">
 <rect width="1200" height="680" fill="url(#bg)"/>
@@ -16,17 +16,17 @@
 <g font-family="DejaVu Sans Mono,monospace" font-size="21">
 <text x="32" y="108" fill="#7ee4ad">ihab@github <tspan fill="#a99df0">~/profile</tspan> <tspan fill="#c6d0e1">(main)</tspan></text>
 <g clip-path="url(#type1)"><text x="32" y="156" fill="#e8eef8">$ git log --format="%h %s" -5</text></g>
-<g opacity="0"><text x="32" y="196" fill="#f3ca83">7a8f21c <tspan fill="#e8eef8">feat: introduce Ihab Yehia — software engineering &amp; applied AI</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.11;.115;1" dur="20s" repeatCount="indefinite"/></g>
-<g opacity="0"><text x="32" y="231" fill="#91a4bd">BAU · Computer Science (AI track) · open-source contributor</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.15;.155;1" dur="20s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="196" fill="#f3ca83">7a8f21c <tspan fill="#e8eef8">feat: introduce Ihab Yehia — software engineering &amp; applied AI</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.11;.115;1" dur="7s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="231" fill="#91a4bd">BAU · Computer Science (AI track) · open-source contributor</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.15;.155;1" dur="7s" repeatCount="indefinite"/></g>
 <g clip-path="url(#type2)"><text x="32" y="276" fill="#e8eef8">$ git show HEAD:developer-profile</text></g>
-<g opacity="0"><text x="32" y="319" fill="#7ee4ad">+ languages <tspan fill="#e6eaf4">Java · Python · C · C++ · PHP · JavaScript · SQL · HTML · CSS</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.28;.285;1" dur="20s" repeatCount="indefinite"/></g>
-<g opacity="0"><text x="32" y="357" fill="#7ee4ad">+ engineering <tspan fill="#e6eaf4">backend · testing · tooling · reliability</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.36;.365;1" dur="20s" repeatCount="indefinite"/></g>
-<g opacity="0"><text x="32" y="395" fill="#7ee4ad">+ projects <tspan fill="#e6eaf4">CATCH · MAKINA / MechIQ · IRONFIT · CampaignIQ</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.44;.445;1" dur="20s" repeatCount="indefinite"/></g>
-<g opacity="0"><text x="32" y="433" fill="#7ee4ad">+ upstream <tspan fill="#e6eaf4">Apache Camel · Kestra · Sotto</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.52;.525;1" dur="20s" repeatCount="indefinite"/></g>
-<g opacity="0"><text x="32" y="471" fill="#f3ca83">~ reviewing <tspan fill="#e6eaf4">Apache Maven PR #14231 (open)</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.60;.605;1" dur="20s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="319" fill="#7ee4ad">+ languages <tspan fill="#e6eaf4">Java · Python · C · C++ · PHP · JavaScript · SQL · HTML · CSS</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.28;.285;1" dur="7s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="357" fill="#7ee4ad">+ engineering <tspan fill="#e6eaf4">backend · testing · tooling · reliability</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.36;.365;1" dur="7s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="395" fill="#7ee4ad">+ projects <tspan fill="#e6eaf4">CATCH · MAKINA / MechIQ · IRONFIT · CampaignIQ</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.44;.445;1" dur="7s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="433" fill="#7ee4ad">+ upstream <tspan fill="#e6eaf4">Apache Camel · Kestra · Sotto</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.52;.525;1" dur="7s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="471" fill="#f3ca83">~ reviewing <tspan fill="#e6eaf4">Apache Maven PR #14231 (open)</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.60;.605;1" dur="7s" repeatCount="indefinite"/></g>
 <g clip-path="url(#type3)"><text x="32" y="539" fill="#e8eef8">$ git commit -m "build carefully, test thoroughly"</text></g>
-<g opacity="0"><text x="32" y="582" fill="#7ee4ad">[main 4f1e2d0] Building useful software, one commit at a time.</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.78;.785;1" dur="20s" repeatCount="indefinite"/></g>
-<g opacity="0"><text x="32" y="636" fill="#7ee4ad">ihab@github <tspan fill="#a99df0">~/profile</tspan> <tspan fill="#e8eef8">$</tspan></text><rect x="430" y="614" width="13" height="25" fill="#e8eef8"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.83;.835;1" dur="20s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="582" fill="#7ee4ad">[main 4f1e2d0] Building useful software, one commit at a time.</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.78;.785;1" dur="7s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="32" y="636" fill="#7ee4ad">ihab@github <tspan fill="#a99df0">~/profile</tspan> <tspan fill="#e8eef8">$</tspan></text><rect x="430" y="614" width="13" height="25" fill="#e8eef8"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.83;.835;1" dur="7s" repeatCount="indefinite"/></g>
 </g>
 <rect x="0" y="677" width="1200" height="3" fill="#243348"/>
 </g>
