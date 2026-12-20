@@ -26,7 +26,7 @@
 <g opacity="0"><text x="32" y="471" fill="#f3ca83">~ reviewing <tspan fill="#e6eaf4">Apache Maven PR #14231 (open)</tspan></text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.60;.605;1" dur="3.5s" repeatCount="1" fill="freeze"/></g>
 <g clip-path="url(#type3)"><text x="32" y="539" fill="#e8eef8">$ git commit -m "build carefully, test thoroughly"</text></g>
 <g opacity="0"><text x="32" y="582" fill="#7ee4ad">[main 4f1e2d0] Building useful software, one commit at a time.</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.78;.785;1" dur="3.5s" repeatCount="1" fill="freeze"/></g>
-<g opacity="0"><text x="32" y="636" fill="#7ee4ad">ihab@github <tspan fill="#a99df0">~/profile</tspan> <tspan fill="#e8eef8">$</tspan></text><rect x="430" y="614" width="13" height="25" fill="#e8eef8"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.83;.835;1" dur="3.5s" repeatCount="1" fill="freeze"/></g>
+<g opacity="0"><text x="32" y="636" fill="#7ee4ad">ihab@github <tspan fill="#a99df0">~/profile</tspan> <tspan fill="#e8eef8">$</tspan></text><rect x="430" y="614" width="13" height="25" fill="#e8eef8"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="1" fill="freeze"/></rect><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.83;.835;1" dur="3.5s" repeatCount="1" fill="freeze"/></g>
 </g>
 <rect x="0" y="677" width="1200" height="3" fill="#243348"/>
 </g>
