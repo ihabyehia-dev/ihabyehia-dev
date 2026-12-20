@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg?v=sunset-20261220" width="100%" alt="Animated Ihab Yehia developer header" />
+  <img src="assets/profile-header.svg?v=workstation-20261220" width="100%" alt="Animated Ihab Yehia developer header" />
 </p>
 
 <p align="center">
