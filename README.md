@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/git-bash-full-terminal.svg" width="100%" alt="Full animated Git Bash terminal presenting Ihab Yehia, skills, projects, and open-source contributions" />
+  <img src="assets/git-bash-full-terminal.svg?v=fast7" width="100%" alt="Full animated Git Bash terminal presenting Ihab Yehia, skills, projects, and open-source contributions" />
 </p>
 
 <p align="center">
