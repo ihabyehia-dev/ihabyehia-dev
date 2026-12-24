@@ -1,15 +1,20 @@
 
+<p align="center">
+  <img src="assets/identity-circuit-banner.svg" width="100%" alt="Ihab Yehia — Software Engineering, Open Source, Applied AI" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/identity-circuit-banner.svg" width="100%" alt="Ihab Yehia — Software Engineering, Open Source, Applied AI" />
-\</p>
+<h1 align="center">Hi, I'm Ihab Yehia 👋</h1>
 
-\<p align="center">
-&#x20; \<a href="mailto\:ihabyehia06\@gmail.com">Email\</a> ·
-&#x20; \<a href="[https://github.com/ihabyehia-dev?tab=repositories](https://github.com/ihabyehia-dev?tab=repositories)">Repositories\</a> ·
-&#x20; \<a href="[https://github.com/search?q=is%3Apr+author%3Aihabyehia-dev+is%3Amerged&type=pullrequests](https://github.com/search?q=is%3Apr+author%3Aihabyehia-dev+is%3Amerged\&type=pullrequests)">Merged Pull Requests\</a> ·
-&#x20; Beirut, Lebanon 🇱🇧
-\</p>
+<p align="center">
+  <strong>Computer Science · AI Engineering · Backend Development · Open Source</strong>
+</p>
+
+<p align="center">
+  <a href="mailto:ihabyehia06@gmail.com">Email</a> ·
+  <a href="https://github.com/ihabyehia-dev?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/search?q=is%3Apr%20author%3Aihabyehia-dev%20is%3Amerged&type=pullrequests">Merged PRs</a> ·
+  Beirut, Lebanon 🇱🇧
+</p>
 
 ---
 
@@ -17,235 +22,140 @@
 
 I'm **Ihab Yehia**, a Computer Science student at **Beirut Arab University**, pursuing the **Artificial Intelligence track**.
 
-I'm passionate about building software that solves real problems, improving existing systems, and understanding the engineering decisions that make applications reliable, maintainable, and efficient.
+I build software with a focus on **backend engineering, applied AI, developer tooling, and software reliability**. I particularly enjoy investigating complex codebases, improving existing systems, and writing tests that make changes safer to maintain.
 
-My work focuses on **AI engineering, backend development, developer tooling, automated testing, and open-source software**.
+I primarily work with **Python and Java**. Alongside my own projects, I contribute to open-source software, including work in the **Apache, Kestra, and Sotto** ecosystems. My current flagship project is **[CATCH](https://github.com/ihabyehia-dev/CATCH)**, an evolving Python testing platform.
 
-I primarily work with **Python and Java**, and I enjoy contributing to established projects where code quality, testing, compatibility, and long-term maintainability matter.
-
-Beyond university projects, I'm actively developing **CATCH**, an intelligent software testing platform, while contributing to open-source ecosystems including **Apache Camel, Apache Wicket, Apache Maven, Kestra, and Sotto**.
-
-### What Drives My Work
-
-- **Software engineering:** Building dependable systems with clear architecture and maintainable code.
-- **Open source:** Improving real-world projects through focused, well-tested contributions.
-- **Developer productivity:** Exploring ways to automate repetitive engineering work and accelerate feedback.
-- **Applied AI:** Using artificial intelligence to solve practical problems rather than building demos without a clear purpose.
-- **Continuous learning:** Expanding my understanding of backend systems, testing infrastructure, and performance engineering.
+I care about engineering that is **useful, testable, understandable, and maintainable**.
 
 ---
 
-## What I'm Currently Building
+## Currently Building: CATCH
 
 ### [CATCH — Intelligent Software Testing](https://github.com/ihabyehia-dev/CATCH)
 
-**Python · AST Analysis · Automated Testing · Developer Tooling**
+**Python · AST Analysis · Test Generation · Execution Infrastructure · Developer Tooling**
 
-CATCH is my primary open-source engineering project.
+CATCH is an evolving Python-based developer tool focused on repository analysis and more intelligent testing workflows. My goal is to make testing feedback faster and more useful without sacrificing correctness or transparency.
 
-It's an evolving Python-based testing platform designed to help developers understand repositories and build more intelligent, reliable testing workflows.
+Areas of development include:
 
-The project explores several connected areas of software engineering:
+- **Repository intelligence:** Analyzing Python code structure, dependencies, and relationships.
+- **Test generation:** Deterministic, AST-based test candidate generation.
+- **Execution infrastructure:** Typed contracts, controlled execution backends, and process management.
+- **Test selection:** Exploring change-impact analysis and prioritization of relevant tests.
+- **Reliability:** Regression coverage, validation, and safeguards for generated output.
 
-- **Repository analysis:** Understanding source structure and relationships between code components.
-- **Test generation:** Deterministic, AST-based generation of test candidates.
-- **Execution infrastructure:** Typed execution contracts, controlled runtime backends, and process management.
-- **Intelligent test selection:** Change-impact analysis and workflows for prioritizing relevant tests.
-- **Software reliability:** Validation, regression testing, and safer handling of generated outputs.
-- **Developer experience:** Modular architecture, automated checks, and maintainable interfaces.
+**Roadmap:** Further optimization and benchmarking; potential Rust-based acceleration where profiling justifies it; and eventual support for ecosystems beyond Python, including Java.
 
-**Long-term direction:** Performance optimization, potential Rust acceleration, improved intelligent test selection, and support for additional programming ecosystems such as Java.
+*CATCH is under active development. Roadmap items and performance targets are not claims of shipped functionality or benchmarked speedups.*
 
-CATCH is under active development. Planned capabilities and performance targets are not presented as completed or benchmark-verified results.
-
-[**Explore the CATCH repository →**](https://github.com/ihabyehia-dev/CATCH)
+**[Explore CATCH →](https://github.com/ihabyehia-dev/CATCH)**
 
 ---
 
 ## Open-Source Contributions
 
-I actively contribute to open-source software through bug fixes, feature improvements, regression testing, and reliability-focused engineering.
-
-My contributions span established developer infrastructure, Java frameworks, monitoring integrations, application services, and testing systems.
+I contribute fixes, tests, and improvements to established projects. The PRs below are linked directly so you can inspect the code and review discussion.
 
 ### Apache Software Foundation
 
-| Project           | Contribution Focus                                                                              | Pull Requests                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| **Apache Camel**  | Concurrency, component reliability, lifecycle behavior, data conversion, and regression testing | [#32026](https://github.com/apache/camel/pull/32026) · [#31753](https://github.com/apache/camel/pull/31753) |
-| **Apache Wicket** | Contributions to Apache's component-oriented Java web framework                                 | [View my Wicket PRs](https://github.com/apache/wicket/pulls?q=author%3Aihabyehia-dev)                       |
-| **Apache Maven**  | Lifecycle fork prerequisite reuse and build-planning correctness                                | [#14231](https://github.com/apache/maven/pull/14231)                                                        |
+| Project | Contribution | PRs |
+| --- | --- | --- |
+| **Apache Camel** | Concurrency and regression testing; JCR lifecycle and conversion fixes | [#32026](https://github.com/apache/camel/pull/32026) · [#31753](https://github.com/apache/camel/pull/31753) |
+| **Apache Wicket** | Java web framework contribution | [My Wicket PRs](https://github.com/apache/wicket/pulls?q=author%3Aihabyehia-dev) |
+| **Apache Maven** | Lifecycle-fork prerequisite reuse and regression coverage | [#14231](https://github.com/apache/maven/pull/14231) |
 
-### Additional Open-Source Projects
+### Other Open-Source Work
 
-| Project                    | Contribution Focus                                                              | Pull Requests                                                                                                                                                                                                                                                           |
-| -------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Kestra**                 | Prometheus exporter scraping, parsing, and automated tests                      | [#84](https://github.com/kestra-io/plugin-prometheus/pull/84)                                                                                                                                                                                                           |
-| **Sotto**                  | Production smoke tests, reliability improvements, and application functionality | [#1067](https://github.com/getsotto/sotto/pull/1067) · [Access #50](https://github.com/getsotto/sotto-access/pull/50)                                                                                                                                                   |
-| **OpenMRS**                | Patient search, filtering, pagination, and regression coverage                  | [#6859](https://github.com/openmrs/openmrs-core/pull/6859) · [#6860](https://github.com/openmrs/openmrs-core/pull/6860) · [#6858](https://github.com/openmrs/openmrs-core/pull/6858) · [REST #783](https://github.com/openmrs/openmrs-module-webservices.rest/pull/783) |
-| **Google Error Prone**     | Java static analysis and regression coverage                                    | [#6445](https://github.com/google/error-prone/pull/6445)                                                                                                                                                                                                                |
-| **Meta Java Business SDK** | Postal-code normalization and compatibility improvements                        | [#503](https://github.com/facebook/facebook-java-business-sdk/pull/503)                                                                                                                                                                                                 |
+| Project | Contribution | PRs |
+| --- | --- | --- |
+| **Kestra** | Prometheus exporter scraping, parsing, and tests | [#84](https://github.com/kestra-io/plugin-prometheus/pull/84) |
+| **Sotto** | Production smoke tests and incident/uptime reliability; copy-link workflow | [#1067](https://github.com/getsotto/sotto/pull/1067) · [#50](https://github.com/getsotto/sotto-access/pull/50) |
+| **OpenMRS** | Patient search, filtering, pagination, and regression tests | [#6859](https://github.com/openmrs/openmrs-core/pull/6859) · [#6860](https://github.com/openmrs/openmrs-core/pull/6860) · [#6858](https://github.com/openmrs/openmrs-core/pull/6858) · [REST #783](https://github.com/openmrs/openmrs-module-webservices.rest/pull/783) |
+| **Google Error Prone** | Java static-analysis improvements and test coverage | [#6445](https://github.com/google/error-prone/pull/6445) |
+| **Meta Java Business SDK** | Country-aware postal-code normalization and compatibility | [#503](https://github.com/facebook/facebook-java-business-sdk/pull/503) |
 
-*The table includes contributions and proposals at different review stages; not every linked PR is necessarily merged.*
+*These links include PRs at different review stages. Apache Maven #14231 is listed as a proposed contribution, not a confirmed merge. The exact Apache Wicket PR number has not been independently verified.*
 
----
+### Selected Engineering Highlights
 
-## Selected Engineering Contributions
+**[Apache Camel #32026](https://github.com/apache/camel/pull/32026) — Concurrency and regression testing**  
+Worked on concurrency-related behavior and tests intended to prevent regressions in Java integration infrastructure.
 
-A closer look at some of my work in established open-source projects.
+**[Apache Camel #31753](https://github.com/apache/camel/pull/31753) — JCR lifecycle and conversion**  
+Worked on lifecycle and data-conversion fixes with supporting regression coverage.
 
-### 1. Apache Camel — Concurrency and Regression Testing
+**[Kestra Prometheus Plugin #84](https://github.com/kestra-io/plugin-prometheus/pull/84) — Monitoring integration**  
+Worked on scraping and parsing behavior alongside automated tests.
 
-[**#32026 — Apache Camel**](https://github.com/apache/camel/pull/32026)
+**[Sotto #1067](https://github.com/getsotto/sotto/pull/1067) — Production reliability**  
+Contributed smoke tests and incident/uptime reliability improvements.
 
-Worked on concurrency-related behavior and regression-test coverage, focusing on reliability in Java integration infrastructure.
+**[Apache Maven #14231](https://github.com/apache/maven/pull/14231) — Build planning (proposed)**  
+Proposed reusing completed prerequisites in lifecycle-fork planning, with regression coverage.
 
-[**#31753 — Apache Camel**](https://github.com/apache/camel/pull/31753)
+### Contribution Activity
 
-Worked on JCR lifecycle behavior and data conversion, supported by tests intended to protect against regressions.
+A GitHub search snapshot from **December 2026** showed **91 merged PRs authored by my account** across my repositories and external projects. This is a historical snapshot, not a live counter or a count limited to upstream contributions.
 
-These contributions reflect my interest in improving established systems through targeted fixes and test-driven verification.
-
-### 2. Apache Wicket — Java Web Framework
-
-[**Apache Wicket Contributions**](https://github.com/apache/wicket/pulls?q=author%3Aihabyehia-dev)
-
-Contributed to Apache Wicket, a component-oriented Java web framework developed by the Apache Software Foundation.
-
-This work expanded my experience contributing to mature Java frameworks and their established engineering practices.
-
-### 3. Kestra — Prometheus Integration
-
-[**PR #84 — Kestra Prometheus Plugin**](https://github.com/kestra-io/plugin-prometheus/pull/84)
-
-Worked on Prometheus exporter scraping and parsing behavior, alongside automated tests.
-
-The contribution focuses on the reliability of monitoring-related workflows and the correctness of data processing.
-
-### 4. Sotto — Production Reliability
-
-[**PR #1067 — Sotto**](https://github.com/getsotto/sotto/pull/1067)
-
-Contributed production smoke tests and incident/uptime reliability improvements.
-
-[**PR #50 — Sotto Access**](https://github.com/getsotto/sotto-access/pull/50)
-
-Implemented a copy-environment-link feature with clipboard fallbacks and JavaScript regression coverage.
-
-### 5. Apache Maven — Build Execution Planning
-
-[**PR #14231 — Apache Maven**](https://github.com/apache/maven/pull/14231)
-
-Proposed improvements to Maven's lifecycle fork planning by reusing completed prerequisites and introducing regression-test coverage.
-
-The work focuses on execution correctness and reducing unnecessary prerequisite processing.
-
-**Status:** Proposed contribution; not listed here as merged.
-
----
-
-## Contribution Activity
-
-My GitHub history includes contributions to external open-source repositories alongside independently developed engineering projects.
-
-**90+ merged pull requests** were reported by GitHub search in December 2026, including contributions across my own repositories and external projects.
-
-[View all merged PRs](https://github.com/search?q=is%3Apr+author%3Aihabyehia-dev+is%3Amerged\&type=pullrequests) · [Explore external contributions](https://github.com/pulls?q=is%3Apr+author%3Aihabyehia-dev+-user%3Aihabyehia-dev)
-
-I value meaningful contributions backed by clear reasoning, tests, and maintainable implementation—not simply the number of pull requests.
+[View merged PRs](https://github.com/search?q=is%3Apr%20author%3Aihabyehia-dev%20is%3Amerged&type=pullrequests) · [View all authored PRs](https://github.com/search?q=is%3Apr%20author%3Aihabyehia-dev&type=pullrequests)
 
 ---
 
 ## Featured Projects
 
-Beyond open-source contributions, I build independent applications to explore backend engineering, software architecture, algorithms, and applied AI.
-
-| Project                                                                                               | Technologies                     | Description                                                                                      |
-| ----------------------------------------------------------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [**CATCH**](https://github.com/ihabyehia-dev/CATCH)                                                   | Python, AST, Testing             | An evolving developer tool for repository analysis and intelligent software testing workflows.   |
-| [**MAKINA / MechIQ**](https://github.com/ihabyehia-dev/MechIQ)                                        | Applied AI, Software Engineering | An experimental automotive AI assistant emphasizing evidence and explicit uncertainty.           |
-| [**IRONFIT**](https://github.com/ihabyehia-dev/IRONFIT-Gym-Membership-Website)                        | PHP, MySQL                       | A gym management application with memberships, reservations, and administrative workflows.       |
-| [**CampaignIQ**](https://github.com/ihabyehia-dev/CampaignIQ)                                         | Python, SQLite                   | An advertising intelligence prototype with budgeting and numerical validation.                   |
-| [**StudyShelf**](https://github.com/ihabyehia-dev/StudyShelf-Student-Marketplace_PROJECT)             | PHP, MySQL, JavaScript           | A student marketplace with catalog browsing, filtering, favorites, and listing management.       |
-| [**Hospital Emergency Triage System**](https://github.com/ihabyehia-dev/Hospital-System-PROJECT.java) | Java, Data Structures            | A patient-priority simulation using queue-based scheduling and stable priority ordering.         |
-| [**Banking Management System**](https://github.com/ihabyehia-dev/Banking-Management-System-project)   | Java, OOP                        | A banking application featuring account operations, transaction history, and persistent records. |
+| Project | Stack | What it does |
+| --- | --- | --- |
+| **[CATCH](https://github.com/ihabyehia-dev/CATCH)** | Python, AST, Testing | Developer tooling for repository analysis and evolving intelligent testing workflows. |
+| **[MAKINA / MechIQ](https://github.com/ihabyehia-dev/MechIQ)** | Applied AI | Experimental automotive assistant emphasizing evidence and explicit uncertainty. |
+| **[IRONFIT](https://github.com/ihabyehia-dev/IRONFIT-Gym-Membership-Website)** | PHP, MySQL | Gym memberships, reservations, and administrative workflows. |
+| **[CampaignIQ](https://github.com/ihabyehia-dev/CampaignIQ)** | Python, SQLite | Advertising-intelligence prototype with budgeting and numerical checks. |
+| **[StudyShelf](https://github.com/ihabyehia-dev/StudyShelf-Student-Marketplace_PROJECT)** | PHP, MySQL, JavaScript | Student marketplace with search, filtering, and listings. |
+| **[Hospital Emergency Triage System](https://github.com/ihabyehia-dev/Hospital-System-PROJECT.java)** | Java, Data Structures | Priority-based patient scheduling simulation. |
+| **[Banking Management System](https://github.com/ihabyehia-dev/Banking-Management-System-project)** | Java, OOP | Account operations, transaction history, and persistent records. |
 
 ---
 
 ## Technical Skills
 
-| Area                              | Technologies and Practices                                                                     |
-| --------------------------------- | ---------------------------------------------------------------------------------------------- |
-| **Programming & Markup**          | Java, Python, C, C++, JavaScript, PHP, SQL, HTML, CSS                                          |
-| **Backend Engineering**           | Spring Boot, REST APIs, JPA/Hibernate                                                          |
-| **Databases**                     | MySQL, SQLite, Relational Database Design                                                      |
-| **Testing & Quality**             | JUnit, pytest, Regression Testing, Test Automation, Static Analysis                            |
-| **Build & Development Tools**     | Maven, Gradle, Git, GitHub, GitHub Actions                                                     |
-| **Infrastructure & Environments** | Docker, Linux, WSL                                                                             |
-| **Engineering Practices**         | Object-Oriented Programming, Data Structures, Algorithms, Debugging, Code Review, CI Workflows |
-| **AI & Emerging Interests**       | Applied AI, Machine Learning, AI-Assisted Development, Intelligent Developer Tools             |
-
-My strongest technical interests lie at the intersection of **backend engineering, software reliability, AI, and developer productivity**.
-
----
-
-## GitHub Activity
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ihabyehia-dev&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=ihabyehia-dev\&theme=github-dark-blue\&hide_border=true)" alt="Ihab Yehia GitHub contribution streak" /> \</p>
-
-My GitHub activity includes independent applications, upstream pull requests, regression tests, and ongoing engineering work on CATCH.
-
-[Explore my repositories](https://github.com/ihabyehia-dev?tab=repositories) · [View my pull requests](https://github.com/search?q=is%3Apr+author%3Aihabyehia-dev\&type=pullrequests)
-
----
-
-## Currently Exploring
-
-- Developing **CATCH** into a reliable, extensible open-source testing platform.
-- Improving automated test generation, intelligent test selection, and regression analysis.
-- Exploring profiling, optimization, and systems-level performance engineering.
-- Strengthening my experience with Java backend architecture and Python tooling.
-- Applying artificial intelligence to practical engineering problems.
-- Continuing contributions to mature open-source repositories.
+| Focus | Technologies & Practices |
+| --- | --- |
+| **Programming & Web** | Python, Java, C, C++, JavaScript, PHP, SQL, HTML, CSS |
+| **Backend & Data** | Spring Boot, REST APIs, JPA/Hibernate, MySQL, SQLite |
+| **Testing & Quality** | pytest, JUnit, Regression Testing, Static Analysis, Test Automation |
+| **Tools & Environments** | Git, GitHub, GitHub Actions, Maven, Gradle, Docker, Linux/WSL |
+| **Software Engineering** | OOP, Data Structures, Algorithms, Debugging, Code Review, CI |
+| **AI Interests** | Applied AI, Machine Learning, AI-Assisted Software Development |
 
 ---
 
 ## Education & Certifications
 
-### Beirut Arab University
+**Beirut Arab University**  
+B.Sc. Computer Science — Artificial Intelligence Track  
+ACM AI Track member
 
-**Bachelor of Science in Computer Science — Artificial Intelligence Track**
+**Certifications**
+- **HackerRank:** Software Engineer Intern Skills Certification — November 2026
+- **Orchestrate:** Certificate of Achievement — December 2026
 
-ACM AI Track member.
+---
 
-### Certifications & Achievements
+## Currently Exploring
 
-- **HackerRank — Software Engineer Intern Skills Certification**
-  November 2026
-- **Orchestrate — Certificate of Achievement**
-  December 2026
+- Building CATCH into a dependable and extensible testing tool.
+- Improving test generation, change-impact analysis, and reliable execution.
+- Profiling Python tools and evaluating performance optimizations.
+- Deepening my experience in Java backend engineering and open-source maintenance.
+- Applying AI to practical developer and business problems.
 
 ---
 
 ## Let's Connect
 
-I'm interested in opportunities involving **software engineering, backend development, AI engineering, developer tools, and open-source collaboration**.
+I'm open to **software engineering, backend development, and AI internships**, as well as open-source collaboration.
 
-I welcome opportunities to learn from experienced engineering teams, contribute to meaningful products, and work on challenging technical problems.
+**[Email me](mailto:ihabyehia06@gmail.com)** · **[Explore my repositories](https://github.com/ihabyehia-dev?tab=repositories)**
 
-**Email:** [ihabyehia06@gmail.com](mailto\:ihabyehia06@gmail.com)
-**GitHub:** [github.com/ihabyehia-dev](https://github.com/ihabyehia-dev)
-
-\<p align="center">
-&#x20; \<strong>Open to software engineering, backend, and AI internships.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="mailto\:ihabyehia06\@gmail.com">Get in touch\</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<em>Building software that is useful, reliable, and worth maintaining.\</em>
-\</p>
+<p align="center"><em>Building software that is useful, reliable, and worth maintaining.</em></p>
