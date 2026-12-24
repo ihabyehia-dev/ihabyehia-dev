@@ -1,7 +1,9 @@
 
+
 <p align="center">
-  <img src="assets/identity-circuit-banner.svg" width="100%" alt="Ihab Yehia — Software Engineering, Open Source & Applied AI" />
+  <img src="assets/ihab-animated-banner.gif" width="100%" alt="Ihab Yehia — Software Engineer & AI Engineer" />
 </p>
+
 
 <h2 align="center">Ihab Yehia</h2>
 
