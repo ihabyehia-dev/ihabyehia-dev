@@ -90,7 +90,7 @@ Worked with interface layouts, visual hierarchy, wireframing, and prototyping us
 
 ## Let's Connect
 
-Open to **software engineering, backend development, and AI engineering positions**, as well as **paid projects and professional collaborations**.
+Open to **software engineering, backend development, and AI engineering positions**, also interested in **collaborations offering valuable real-world experience and professional growth**.
 
 **[Get in touch](mailto:ihabyehia06@gmail.com)** · **[Explore my work](https://github.com/ihabyehia-dev?tab=repositories)**
 
